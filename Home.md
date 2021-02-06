@@ -32,4 +32,9 @@ npm run build
 npm run deploy
 ```
 
+```
+npm install react-color --save
+npm i @types/react-color
+```
+
 https://smallcopse.github.io/react-practice/
