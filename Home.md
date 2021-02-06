@@ -34,7 +34,9 @@ npm run deploy
 
 ```
 npm install react-color --save
-npm i @types/react-color
+npm install @types/react-color
+npm install reactcss --save
+npm install @types/reactcss --save
 ```
 
 https://smallcopse.github.io/react-practice/
